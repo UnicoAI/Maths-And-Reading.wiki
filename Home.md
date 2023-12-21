@@ -1,9 +1,9 @@
-Welcome to the Maths-And-Reading!
-## By Marius Boncica
-### Mobile Application created for kids 5-8 years Old using Asp.net MAUI.
-##Video Testing
-##Multiplatform Testing [Video Testing: Window Machine/Android/IOS](https://youtu.be/1zrBRMwxHfU)
-##Android Testing [Video Testing Android Apk installation and running performance](https://youtu.be/PFwcivJVeak?si=0ZoSEBelFFBNozZO)
+# Welcome to the Maths-And-Reading!
+# By Marius Boncica
+## Mobile Application created for kids 5-8 years Old using Asp.net MAUI.
+## Video Testing
+### Multiplatform Testing [Video Testing: Window Machine/Android/IOS](https://youtu.be/1zrBRMwxHfU)
+### Android Testing [Video Testing Android Apk installation and running performance](https://youtu.be/PFwcivJVeak?si=0ZoSEBelFFBNozZO)
 
 ## Wireframes
 
