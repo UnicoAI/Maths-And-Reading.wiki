@@ -18,7 +18,6 @@
 
 ## Code Screenshots
 
-![Screenshot 2023-11-14 002756](https://github.com/UnicoAI/Maths-And-Reading/assets/102974083/831a35bb-12fb-4d3b-8c60-d09340e2a812)
 ![wrongans](https://github.com/UnicoAI/Maths-And-Reading/assets/102974083/62128724-3019-4cde-a043-e3b570fa2cb7)
 
 ##  Screenshot Testing
